@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chetana Shiksha Niketan – AI Assistant</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!--
+    ============================================================
+    DEMO PAGE — Replace this section with your actual website.
+    The chatbot widget below is self-contained and portable.
+    ============================================================
+  -->
+  <main class="demo-page">
+    <div class="demo-hero">
+      <div class="demo-logo">
+        <div class="demo-logo-icon">চ</div>
+        <div>
+          <h1>Chetana Shiksha Niketan</h1>
+          <p>Empowering students from Class I to Class XII</p>
+        </div>
+      </div>
+      <div class="demo-tagline">
+        <span class="demo-badge">AI Assistant Active</span>
+        <p>Have questions about admissions, courses, or timings? <br/>Tap the chat icon in the corner!</p>
+      </div>
+    </div>
+  </main>
+
+  <!-- ============================================================
+       CHATBOT WIDGET — This entire section is the widget.
+       Copy everything from here to the closing </div id="csn-chatbot-root">
+       into any page you want the bot to appear on.
+  ============================================================ -->
+  <div id="csn-chatbot-root">
+
+    <!-- Floating launcher button -->
+    <button id="chat-launcher" class="chat-launcher" aria-label="Open chat assistant" aria-expanded="false">
+      <!-- Chat icon (shown when closed) -->
+      <svg class="launcher-icon icon-chat" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+      </svg>
+      <!-- Close icon (shown when open) -->
+      <svg class="launcher-icon icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true">
+        <line x1="18" y1="6" x2="6" y2="18"/>
+        <line x1="6" y1="6" x2="18" y2="18"/>
+      </svg>
+      <!-- Notification badge (shown when there's an unread greeting) -->
+      <span class="launcher-badge" id="launcher-badge" aria-hidden="true">1</span>
+    </button>
+
+    <!-- Chat window -->
+    <div id="chat-window" class="chat-window" role="dialog" aria-label="CSN Assistant" aria-modal="true">
+
+      <!-- Header -->
+      <div class="chat-header">
+        <div class="chat-header-info">
+          <div class="bot-avatar" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="8" r="4"/>
+              <path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/>
+              <path d="M9 8h.01M15 8h.01"/>
+            </svg>
+          </div>
+          <div>
+            <p class="chat-header-name">CSN Assistant</p>
+            <p class="chat-header-status">
+              <span class="status-dot" aria-hidden="true"></span>
+              Online
+            </p>
+          </div>
+        </div>
+        <button class="chat-close-btn" id="chat-close-btn" aria-label="Close chat">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"/>
+            <line x1="6" y1="6" x2="18" y2="18"/>
+          </svg>
+        </button>
+      </div>
+
+      <!-- Message list -->
+      <div class="chat-messages" id="chat-messages" role="log" aria-live="polite" aria-label="Chat messages">
+        <!-- Messages are injected here by script.js -->
+      </div>
+
+      <!-- Quick suggestion chips (shown at start) -->
+      <div class="chat-suggestions" id="chat-suggestions" aria-label="Quick questions">
+        <p class="suggestions-label">Quick questions</p>
+        <div class="suggestions-list">
+          <button class="chip" data-query="What courses do you offer?">Courses offered</button>
+          <button class="chip" data-query="What are the class timings?">Class timings</button>
+          <button class="chip" data-query="How can I get admitted?">Admission process</button>
+          <button class="chip" data-query="What are the fees?">Fee structure</button>
+          <button class="chip" data-query="Who are the teachers at CSN?">Faculty</button>
+          <button class="chip" data-query="Where is the coaching center located?">Location</button>
+        </div>
+      </div>
+
+      <!-- Input bar -->
+      <div class="chat-input-bar">
+        <textarea
+          id="chat-input"
+          class="chat-input"
+          placeholder="Ask me anything about CSN…"
+          rows="1"
+          maxlength="500"
+          aria-label="Type your message"
+        ></textarea>
+        <button id="send-btn" class="send-btn" aria-label="Send message" disabled>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="22" y1="2" x2="11" y2="13"/>
+            <polygon points="22 2 15 22 11 13 2 9 22 2"/>
+          </svg>
+        </button>
+      </div>
+      <p class="chat-footer">Powered by Chetana Shiksha Niketan · AI may make mistakes</p>
+
+    </div><!-- /chat-window -->
+
+  </div><!-- /csn-chatbot-root -->
+
+  <script src="script.js"></script>
+</body>
+</html>
